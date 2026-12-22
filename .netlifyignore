@@ -1,0 +1,5 @@
+data/
+uploads/
+*.bat
+*.pptx
+README.txt

@@ -1,0 +1,9 @@
+{
+  "name": "jobconnect-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JobConnect full-stack online job portal with Netlify Functions + Blobs, PHP/MySQL, and local SQLite support.",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

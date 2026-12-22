@@ -1,0 +1,14 @@
+# Netlify local state & build artifacts (never commit .netlify/state.json)
+.netlify/
+
+# Node dependencies
+node_modules/
+
+# Local SQLite database & user uploads
+data/
+uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

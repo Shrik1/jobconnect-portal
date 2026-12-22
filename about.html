@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - JobConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="brand-mark">J</span> Job<span>Connect</span></a>
+
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="companies.html">Companies</a>
+      <a href="post-job.html">Post a Job</a>
+      <a href="about.html" class="active" aria-current="page">About Us</a>
+      <a href="login.html" class="nav-mobile-only" data-mobile-guest>Log In</a>
+      <a href="register.html" class="nav-mobile-only" data-mobile-guest>Register</a>
+      <a href="dashboard.html" class="nav-mobile-only d-none" data-mobile-auth>Dashboard</a>
+      <button type="button" class="nav-mobile-only nav-mobile-btn d-none" data-mobile-auth data-logout-btn>Log Out</button>
+    </nav>
+
+    <div class="header-actions" id="headerActions">
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark theme" title="Switch theme">☾</button>
+      <span id="authNavActions" class="auth-nav-actions">
+        <a href="login.html" class="text-link nav-desktop-action">Log In</a>
+        <a href="register.html" class="text-link nav-desktop-action">Register</a>
+        <a href="post-job.html" class="pill pill-dark nav-desktop-action">Post a Job</a>
+      </span>
+      <button class="menu-btn" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section intro" style="min-height: auto; padding-bottom: 60px;">
+      <div class="intro-grid">
+        <div>
+          <h1 class="display">Bridging the gap between <span>talent</span> and opportunity.</h1>
+        </div>
+        <div class="intro-copy pt-lg-4">
+          <h2>Our Mission</h2>
+          <p>
+            JobConnect was founded with a simple goal: to make the job search process seamless, transparent, and highly effective for both candidates and employers. We believe that everyone deserves a career they love, and every company deserves the perfect fit for their team.
+          </p>
+          <p>
+            Built as a full-stack university project, this platform connects real candidate profiles, employer dashboards, database-driven job listings, and application tracking.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="jobs.html" class="pill pill-dark">Explore Open Jobs ↗</a>
+            <a href="register.html" class="pill pill-outline">Create Account</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" style="padding-top: 60px;">
+      <div class="process-heading">
+        <h2>Our Core <em>Values</em></h2>
+        <p>The principles that drive our platform and help us deliver the best experience to our users.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card d-flex flex-column justify-content-center">
+          <span class="card-kicker">01.</span>
+          <h3>Empowerment</h3>
+          <p>We provide job seekers with the tools, insights, and opportunities they need to take control of their careers and achieve their goals.</p>
+        </div>
+        <div class="process-card d-flex flex-column justify-content-center">
+          <span class="card-kicker">02.</span>
+          <h3>Transparency</h3>
+          <p>No hidden fees, no fake listings. We prioritize clear, upfront communication regarding salaries, requirements, and application statuses.</p>
+        </div>
+        <div class="process-card d-flex flex-column justify-content-center">
+          <span class="card-kicker">03.</span>
+          <h3>Innovation</h3>
+          <p>We combine responsive design with fast filtering, role-based dashboards, and streamlined hiring workflows.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <a href="index.html" class="footer-brand">Job<span>Connect</span></a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Find Jobs</a>
+        <a href="companies.html">Companies</a>
+        <a href="post-job.html">Post a Job</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="admin.html">Database</a>
+      </div>
+      <div>&copy; 2026 JobConnect · University Project</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/static-fallback.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
